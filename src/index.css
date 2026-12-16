@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { @apply bg-charcoal text-paper font-body antialiased; }
+:focus-visible { outline: 2px solid #2678D5; outline-offset: 3px; border-radius: 2px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-2 px-6 py-3.5 font-semibold text-base transition-colors duration-200 rounded-sm; }
+  .btn-primary { @apply bg-signal text-charcoal hover:bg-yellow-300; }
+  .btn-outline { @apply border border-paper/40 text-paper hover:border-signal hover:text-signal; }
+  .section-title { @apply font-display font-extrabold uppercase leading-[0.95] text-4xl sm:text-5xl lg:text-6xl tracking-tight; }
+}
